@@ -69,7 +69,7 @@ const documentHead = (props: DocumentProps | undefined) => {
 	if (ogImage.startsWith("/") && props?.baseUrl) {
 		ogImage = `${props.baseUrl}${ogImage}`;
 	}
-	const favicon = props?.faviconHref || "/icon.svg";
+	const favicon = props?.faviconHref || "/icon.png";
 
 	return {
 		meta: [
