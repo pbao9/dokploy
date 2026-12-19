@@ -179,8 +179,8 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 		--popover: 0 0% 100%;
 		--popover-foreground: 240 10% 3.9%;
 
-		--primary: 240 5.9% 10%;
-		--primary-foreground: 0 0% 98%;
+		--primary: 20 81% 50%;
+		--primary-foreground: 0 0% 100%;
 
 		--secondary: 240 4.8% 95.9%;
 		--secondary-foreground: 240 5.9% 10%;
@@ -196,7 +196,7 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 
 		--border: 240 5.9% 90%;
 		--input: 240 5.9% 90%;
-		--ring: 240 10% 3.9%;
+		--ring: 20 81% 50%;
 
 		--radius: 0.5rem;
 		--overlay: rgba(0, 0, 0, 0.2);
@@ -208,12 +208,12 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 		--chart-5: 27 87% 67%;
 		--sidebar-background: 0 0% 98%;
 		--sidebar-foreground: 240 5.3% 26.1%;
-		--sidebar-primary: 240 5.9% 10%;
-		--sidebar-primary-foreground: 0 0% 98%;
+		--sidebar-primary: 20 81% 50%;
+		--sidebar-primary-foreground: 0 0% 100%;
 		--sidebar-accent: 240 4.8% 95.9%;
 		--sidebar-accent-foreground: 240 5.9% 10%;
 		--sidebar-border: 220 13% 91%;
-		--sidebar-ring: 217.2 91.2% 59.8%;
+		--sidebar-ring: 20 81% 50%;
 	}
 
 	.dark {
@@ -227,8 +227,8 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 		--popover: 240 10% 3.9%;
 		--popover-foreground: 0 0% 98%;
 
-		--primary: 0 0% 98%;
-		--primary-foreground: 240 5.9% 10%;
+		--primary: 20 81% 54%;
+		--primary-foreground: 0 0% 100%;
 
 		--secondary: 240 3.7% 15.9%;
 		--secondary-foreground: 0 0% 98%;
@@ -244,7 +244,7 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 
 		--border: 240 3.7% 15.9%;
 		--input: 240 4% 10%;
-		--ring: 240 4.9% 83.9%;
+		--ring: 20 81% 54%;
 
 		--overlay: rgba(0, 0, 0, 0.5);
 
@@ -255,12 +255,12 @@ body[data-scroll-locked] [data-slot="sidebar-inset"] {
 		--chart-2: 340 75% 55%;
 		--sidebar-background: 240 5.9% 10%;
 		--sidebar-foreground: 240 4.8% 95.9%;
-		--sidebar-primary: 224.3 76.3% 48%;
+		--sidebar-primary: 20 81% 54%;
 		--sidebar-primary-foreground: 0 0% 100%;
 		--sidebar-accent: 240 3.7% 15.9%;
 		--sidebar-accent-foreground: 240 4.8% 95.9%;
 		--sidebar-border: 240 3.7% 15.9%;
-		--sidebar-ring: 217.2 91.2% 59.8%;
+		--sidebar-ring: 20 81% 54%;
 	}
 }
 
