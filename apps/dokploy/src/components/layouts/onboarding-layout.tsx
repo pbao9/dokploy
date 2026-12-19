@@ -26,23 +26,28 @@ export const OnboardingLayout = ({ children, leftPanel }: Props) => {
 
 	return (
 		<div className="container relative min-h-svh flex-col items-center justify-center flex lg:max-w-none lg:grid lg:grid-cols-2 lg:px-0 w-full">
-			<div className="relative hidden h-full flex-col  p-10 text-primary dark:border-r lg:flex">
-				<div className="absolute inset-0 bg-muted" />
+			<div className="relative hidden h-full flex-col overflow-hidden p-10 text-white dark:border-r lg:flex">
+				<img
+					src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=85"
+					alt=""
+					className="absolute inset-0 h-full w-full object-cover"
+				/>
+				<div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/45 to-black/60" />
 				<Link
 					to="/"
-					className="relative z-20 flex items-center text-lg font-medium gap-4  text-primary"
+					className="relative z-20 flex items-center text-lg font-medium gap-4 text-white"
 				>
 					<Logo
-						className="size-10"
-						logoUrl={logoUrl}
-						logoLightUrl={logoLightUrl}
+						className="h-10 w-auto"
+						logoUrl={logoUrl || "/logo-dark.png"}
+						logoLightUrl={logoUrl || "/logo-dark.png"}
 					/>
 					{appName}
 				</Link>
 				<div className="relative z-20 mt-auto">
 					{leftPanel ?? (
 						<blockquote className="space-y-2">
-							<p className="text-lg text-primary">{appDescription}</p>
+							<p className="text-lg text-white/95">{appDescription}</p>
 						</blockquote>
 					)}
 				</div>
